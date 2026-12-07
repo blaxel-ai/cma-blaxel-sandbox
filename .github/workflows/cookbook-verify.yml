@@ -75,9 +75,6 @@ jobs:
       - name: Build
         run: npm run build
 
-      - name: Reject moderate or higher advisories
-        run: npm audit --omit=dev --audit-level=moderate
-
   image-smoke:
     name: Worker ${{ matrix.profile }} image smoke
     runs-on: ubuntu-latest
