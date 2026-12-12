@@ -30,9 +30,9 @@ attrs==26.1.0 \
     #   blaxel
     #   jsonschema
     #   referencing
-blaxel==0.4.31 \
-    --hash=sha256:6b9d1aebb2961dc4171d4b0919180ffb54d4e4aa82fbb8cc789ef9e0fdd9e5ab \
-    --hash=sha256:cb83d71bd0df489c5f0a16f7cb594480425aa0669b814e46354c58a04f9157d2
+blaxel==0.4.32 \
+    --hash=sha256:113c0c983147939f44335a3841d030bc65dcc0acfac4226d5680d23713ac142b \
+    --hash=sha256:4ad37369e638c08ef73ae9e20fcac0e49b9e091df4e26c723e90ecea639ed54f
     # via -r orchestrator/requirements.txt
 certifi==2026.10.23 \
     --hash=sha256:a9895e6e2758b371e0545e321a3a8fd1fcfd9829ada8824a936dfb16aaaf36cd \
